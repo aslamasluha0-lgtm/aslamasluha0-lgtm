@@ -1,4 +1,4 @@
-h1 align="center">Hi 👋, I'm muhammed aslam</h1>
+<h1> align="center">Hi 👋, I'm muhammed aslam</h1>
 <h3 align="center">A aspiring fullstack developer in kerala</h3>
 
 - 🔭 I’m currently working on [devstore](C# 0 0 aslamasluha0-lgtm/e-commerce)
