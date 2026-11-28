@@ -1,16 +1,54 @@
-## Hi there 👋
+# Hi, I'm Muhammed Aslam 👋
 
-<!--
-**aslamasluha0-lgtm/aslamasluha0-lgtm** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Frontend Developer | React.js
 
-Here are some ideas to get you started:
+I'm a Computer Science graduate and Frontend Developer passionate about building clean, responsive, and user-friendly web applications.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I enjoy learning new technologies, solving problems, and improving my development skills.
+
+---
+
+### 🛠️ Tech Stack
+
+**Frontend**
+- HTML5, CSS3, JavaScript (ES6+)
+- React.js
+- Tailwind CSS
+- React Router
+
+**State Management & Data Fetching**
+- Redux Toolkit
+- TanStack Query
+
+**Tools & Others**
+- Git & GitHub
+- REST APIs
+- Axios / Fetch API
+- JSON Server
+
+---
+
+### 🚀 Projects
+
+- **E-commerce Application** – A React-based shopping application with state management and API integration.
+- **Notes Application** – A CRUD application built using React.
+- **Authentication System** – A frontend authentication flow using React.
+
+---
+
+### 🌱 Currently Learning
+
+- Improving React.js skills
+- Backend development
+- Data Structures & Algorithms
+- Python and Django
+
+---
+
+### 📫 Connect With Me
+
+- Email: [aslamasluha0@gmail.com](mailto:aslamasluha0@gmail.com)
+
+---
+
+⭐ Thanks for visiting my profile!
