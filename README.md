@@ -1,17 +1,11 @@
-# Hi, I'm Muhammed Aslam 👋
+h1 align="center">Hi 👋, I'm muhammed aslam</h1>
+<h3 align="center">A aspiring fullstack developer in kerala</h3>
 
-### Frontend Developer | React.js
+- 🔭 I’m currently working on [devstore](C# 0 0 aslamasluha0-lgtm/e-commerce)
 
-I'm a Computer Science graduate and Frontend Developer passionate about building clean, responsive, and user-friendly web applications.
+- 🌱 I’m currently learning **Django,fastapi,rag,llm,devops,orm,drf**
 
-I enjoy learning new technologies, solving problems, and improving my development skills.
-
----
-
-### 🛠️ Tech Stack
-
-# 💫 About Me:
-🔭 I’m currently working on<br>👯 I’m looking to collaborate on<br>🤝 I’m looking for help with<br>🌱 I’m currently learning<br>💬 Ask me about<br>⚡ Fun fact
+- 👨‍💻 All of my projects are available at [https://aslamasluha0-lgtm.github.io/aslam.github.io/](https://aslamasluha0-lgtm.github.io/aslam.github.io/)
 
 
 
@@ -27,16 +21,6 @@ I enjoy learning new technologies, solving problems, and improving my developmen
 - **Notes Application** – A CRUD application built using React.
 - **Authentication System** – A frontend authentication flow using React.
 
----
-
-### 🌱 Currently Learning
-
-- Improving React.js skills
-- Backend development
-- Data Structures & Algorithms
-- Python and Django
-
----
 ---
 
 ### 📫 Connect With Me
