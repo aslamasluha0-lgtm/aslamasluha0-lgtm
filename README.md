@@ -66,8 +66,6 @@ I'm a **Computer Science graduate** and **Frontend Developer** who enjoys buildi
 | 📝 **Notes Application** | Full CRUD notes app with a clean interface | React |
 | 🔐 **Authentication System** | Frontend authentication flow with protected routes | React, React Router |
 
-> 🔗 Add a **Live Demo** or **Repo** link to each project to make this section stronger.
-
 ---
 
 ## 🎯 Currently Learning
