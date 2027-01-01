@@ -1,3 +1,5 @@
+<p align="center"><img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1B2A,50:126782,100:6965DB&height=120&section=header" alt="" /></p>
+
 <!-- Header banner -->
 <h1 align="center">Hi, I'm Muhammed Aslam 👋</h1>
 
@@ -6,8 +8,8 @@
 </p>
 
 <p align="center">
-  <a href="mailto:aslamasluha0@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-  <a href="https://github.com/aslamasluha0-lgtm"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+  <a href="mailto:aslamasluha0@gmail.com"><img src="https://img.shields.io/badge/Email-126782?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://github.com/aslamasluha0-lgtm"><img src="https://img.shields.io/badge/GitHub-393D76?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
   <!-- Add your LinkedIn link below -->
   <!-- <a href="YOUR_LINKEDIN_URL"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a> -->
 </p>
@@ -78,6 +80,7 @@ I'm a **Computer Science graduate** and **Frontend Developer** who enjoys buildi
 ![React Hook Form](https://img.shields.io/badge/React%20Hook%20Form-%23EC5990.svg?style=flat-square&logo=reacthookform&logoColor=white)
 
 </div>
+
 ## 🚀 Featured Projects
 
 | Project | Description | Tech |
@@ -85,6 +88,7 @@ I'm a **Computer Science graduate** and **Frontend Developer** who enjoys buildi
 | 🛒 **E-commerce Application** | Shopping app with state management and API integration | React, Redux, REST API |
 | 📝 **Notes Application** | Full CRUD notes app with a clean interface | React |
 | 🔐 **Authentication System** | Frontend authentication flow with protected routes | React, React Router |
+| 📝 [Django Blog](https://github.com/aslamasluha0-lgtm/Django-blog-app) | Blog application | Django, Python |
 
 ---
 
