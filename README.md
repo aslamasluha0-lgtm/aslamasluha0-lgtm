@@ -7,7 +7,7 @@
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=61DAFB&center=true&vCenter=true&width=600&lines=Frontend+Developer+%7C+React.js;Aspiring+Python+Full+Stack+Developer;Learning+AI+Engineering" alt="Typing SVG" />
 </p>
 
-
+<p align="center"><img src="https://user-images.githubusercontent.com/74038190/212748842-9fcbad5b-6173-4175-8a61-521f3dbb7514.gif" width="350" alt="Animated developer at work" /></p>
 
 <p align="center">
   <a href="mailto:aslamasluha0@gmail.com"><img src="https://img.shields.io/badge/Email-126782?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
