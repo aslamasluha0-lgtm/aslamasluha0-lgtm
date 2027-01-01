@@ -124,7 +124,7 @@ I'm open to learning opportunities, collaborations, and projects that blend grea
 
 <p align="center">
   ⭐ Thanks for visiting my profile!<br/><br/>
-  <a href="https://visitcount.itsvg.in"><img src="https://komarev.com/ghpvc/?username=aslamasluha0-lgtm&icon=0&color=0" alt="Profile views" /></a>
+  <a href="https://visitcount.itsvg.in"><img src="https://komarev.com/ghpvc/?username=aslamasluha0-lgtm&icon=0&color=126782" alt="Profile views" /></a>
 </p>
 
 <!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
